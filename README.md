@@ -38,3 +38,11 @@ reduces manual operation.
 - LED turns ON automatically in darkness.
 - LED turns OFF automatically in daylight.
 - Saves electrical energy.
+## How to Run
+
+1. Open the Wokwi simulation link.
+2. Start the Arduino simulation.
+3. Change the light intensity of the LDR sensor.
+4. Observe the LED.
+5. In darkness, the LED turns ON.
+6. In daylight, the LED turns OFF.
