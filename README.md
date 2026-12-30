@@ -31,3 +31,10 @@ and switches OFF during daylight.
 
 This project helps save electrical energy and
 reduces manual operation.
+## Features
+
+- Automatic street light control.
+- Detects surrounding light using an LDR sensor.
+- LED turns ON automatically in darkness.
+- LED turns OFF automatically in daylight.
+- Saves electrical energy.
