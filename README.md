@@ -46,3 +46,18 @@ reduces manual operation.
 4. Observe the LED.
 5. In darkness, the LED turns ON.
 6. In daylight, the LED turns OFF.
+## Technologies Used
+
+- Arduino Uno
+- Arduino IDE
+- C++ Programming
+- Wokwi Simulator
+- LDR Sensor
+
+## Project Status
+
+Completed successfully.
+
+## Author
+
+Created as an Arduino-based mini project.
