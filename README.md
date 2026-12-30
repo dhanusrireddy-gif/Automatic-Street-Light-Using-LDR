@@ -23,3 +23,11 @@ Automatic_Street_Light.ino
 ## Project Circuit
 
 ![Automatic Street Light Circuit](circuit.png)
+## Conclusion
+
+The Automatic Street Light Using LDR project
+automatically switches ON the LED during darkness
+and switches OFF during daylight.
+
+This project helps save electrical energy and
+reduces manual operation.
