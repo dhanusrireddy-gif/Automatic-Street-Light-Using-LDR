@@ -20,3 +20,6 @@ Automatic_Street_Light.ino
 ## Simulation
 
 [Click here to open Wokwi Simulation](https://wokwi.com/projects/484855836288206849)
+## Project Circuit
+
+![Automatic Street Light Circuit](circuit.png)
