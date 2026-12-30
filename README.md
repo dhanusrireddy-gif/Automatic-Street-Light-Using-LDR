@@ -18,4 +18,5 @@ During daylight, LED turns OFF.
 Automatic_Street_Light.ino
 
 ## Simulation
-https://wokwi.com/projects/484855836288206849
+
+[Click here to open Wokwi Simulation](https://wokwi.com/projects/484855836288206849)
